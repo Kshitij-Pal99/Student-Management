@@ -1,0 +1,50 @@
+
+.container{
+    margin-left: 20%;
+    margin-top: 39%;
+
+}
+
+
+
+form{
+    
+    height: 100%;
+    width: 100%;
+     
+}
+input{
+    color:black;
+    font-size: 20px;
+    margin-left: 3% ;
+
+}
+
+button{
+    border: 1px solid blue ;
+    
+    color: lightblue;
+    background-color: blue;
+
+    height: 25px;
+    width: 90px;
+}
+body{
+    background-image: url('/Student/img/login.jpg');   
+    background-size: 50%;
+    background-repeat: no-repeat;
+    background-size: 100%;
+    height: 300px;
+    /* width: 900px; */
+    
+
+       
+}
+
+#btn:hover{
+    color:white;
+    border-radius: 10px;
+}
+
+
+

@@ -1,0 +1,71 @@
+
+header{
+    border: 1px solid;
+    height: 60px;
+    width: 100%;
+    background-color: palevioletred;
+}
+
+h2{
+    text-align: center;
+    height: 40px;
+    width: 100%;
+}
+
+table{
+    border: 1px solid;
+    height: 400px;
+    width: 400px;
+    margin-left: 60%;
+    margin-top: -24%;
+}
+
+
+img{
+    border: 2px solid pink;
+    height: 300px;
+    width: 300px;
+    margin-left: 10%;
+    margin-top: 8%;
+}
+img:hover{
+    border-radius: 10px;
+    
+}
+#one{
+    margin-left: 3%;
+}
+
+
+section{
+    border: 2px solid;
+    height:550px ;
+    width:50%;
+
+}
+
+aside{
+    border: 2px solid;
+    height: 500px;
+    width: 50%;
+    margin-left: 50%;
+    margin-top: -43.8%;
+    /* margin-left: 40%; */
+
+}
+
+button{
+    border: 1px solid white;
+    border-radius: 7px;
+    height: 40px;
+    width: 90px;
+    background-color:skyblue;
+    color: beige;
+    text-size-adjust: 17px;
+    margin-left: 60%;
+}
+
+#imageInput{
+    margin-left: 60%;
+    
+}
